@@ -1,0 +1,643 @@
+:root {
+    --main-color: #343434;
+}
+
+/* home */
+div.home_section {
+    background-position: center center;
+    background-size: cover;
+    background-image: linear-gradient(#000000a8), url(../imgs/bg.jpg);
+}
+nav div a.logo {
+    font-weight: 900;
+    font-size: 18px;
+    font-family: "Montserrat", sans-serif;
+}
+nav {
+    background-color: #f3f3f3;
+}
+.nav-link::after {
+    content: ""; 
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+    width: 0;
+    height: 2px;
+    background-color: var(--main-color);
+    transition: width 0.3s;
+}
+.nav-link.active::after {
+    width: 100%;
+}
+.navbar-expand-lg .navbar-nav .nav-link {
+    position: relative;
+    color: #111;
+    padding: 0;
+}
+header#home h1 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 53px;
+    font-weight: 900;
+}
+header#home p {
+  font-size: 60px;
+  font-weight: 200;
+}
+div p.animated_text span {
+  position: relative;
+  font-family: "Montserrat", sans-serif;
+}
+
+div p.animated_text span::before {
+    content: "";
+    font-size: 60px;
+    animation-name: typing;
+    animation-duration: 6s;
+    animation-timing-function: ease-in-out;
+    animation-delay: 1s;
+    animation-iteration-count: infinite;
+}
+div p.animated_text span::after {
+  content: "|";
+  font-size: 60px;
+}
+
+@keyframes typing {
+  /* Larry Daniels */
+    0% {
+      content: "L";
+    }
+    1.5% {
+      content: "La";
+    }
+    3% {
+      content: "Lar";
+    }
+    4.5% {
+      content: "Larr";
+    }
+    6% {
+      content: "Larry";
+    }
+    7.5% {
+      content: "Larry ";
+    }
+    9% {
+      content: "Larry D";
+    }
+    10.5% {
+      content: "Larry Da";
+    }
+    12% {
+      content: "Larry Dan";
+    }
+    13.5% {
+      content: "Larry Dani";
+    }
+    15% {
+      content: "Larry Danie";
+    }
+    16.5% {
+      content: "Larry Daniel";
+    }
+    18% {
+      content: "Larry Daniels";
+    }
+  
+    20% {
+      content: "Larry Daniel";
+    }
+    21.5% {
+      content: "Larry Danie";
+    }
+    23% {
+      content: "Larry Dani";
+    }
+    24.5% {
+      content: "Larry Dan";
+    }
+    26% {
+      content: "Larry Da";
+    }
+    27.5% {
+      content: "Larry D";
+    }
+    29% {
+      content: "Larry ";
+    }
+    30.5% {
+      content: "Larry";
+    }
+    32% {
+      content: "Larr";
+    }
+    33.5% {
+      content: "Lar";
+    }
+    35% {
+      content: "La";
+    }
+    36.5% {
+      content: "L";
+    }
+    38% {
+      content: "";
+    }
+  
+    /* Developer */
+    40% {
+      content: "D";
+    }
+    41.5% {
+      content: "De";
+    }
+    43% {
+      content: "Dev";
+    }
+    44.5% {
+      content: "Deve";
+    }
+    46% {
+      content: "Devel";
+    }
+    47.5% {
+      content: "Develo";
+    }
+    49% {
+      content: "Develop";
+    }
+    50.5% {
+      content: "Develope";
+    }
+    52% {
+      content: "Developer";
+    }
+  
+    54% {
+      content: "Develope";
+    }
+    55.5% {
+      content: "Develop";
+    }
+    57% {
+      content: "Develo";
+    }
+    58.5% {
+      content: "Devel";
+    }
+    60% {
+      content: "Deve";
+    }
+    61.5% {
+      content: "Dev";
+    }
+    63% {
+      content: "De";
+    }
+    64.5% {
+      content: "D";
+    }
+    66% {
+      content: "";
+    }
+  
+    /* Designer */
+    68% {
+      content: "D";
+    }
+    69.5% {
+      content: "De";
+    }
+    71% {
+      content: "Des";
+    }
+    72.5% {
+      content: "Desi";
+    }
+    74% {
+      content: "Desig";
+    }
+    75.5% {
+      content: "Design";
+    }
+    77% {
+      content: "Designe";
+    }
+    78.5% {
+      content: "Designer";
+    }
+  
+    80% {
+      content: "Designe";
+    }
+    81.5% {
+      content: "Design";
+    }
+    83% {
+      content: "Desig";
+    }
+    84.5% {
+      content: "Desi";
+    }
+    86% {
+      content: "Des";
+    }
+    87.5% {
+      content: "De";
+    }
+    89% {
+      content: "D";
+    }
+    90.5% {
+      content: "";
+    }
+
+    100% {
+    content: "";
+    }
+}  
+
+nav ul.ul_font {
+font-family: "Poppins", sans-serif;
+font-size: 15px;
+font-weight: 200;
+} 
+div.icons_header {
+width: 15%;
+} 
+
+div.icons_header ul li {
+padding: 5px;
+background-color: #010f19;
+}  
+
+/* home */
+
+
+
+/*About me  */
+
+div.about-img::after {
+    content: "";
+    position: absolute;
+    width: 70%;
+    height: 70%;
+    left: 0;
+    bottom: -2%;
+    background-image: url(../imgs/dots.png);
+    background-repeat: repeat;
+    z-index: -1;
+
+}
+div.about_content ul li {
+  font-size: 12px;
+  font-weight: 700;
+}
+div.prog_height {
+  height: 25px;
+  border-radius: 5px;
+  margin-block: 25px;
+}
+
+div.right_content {
+  font-family: "Poppins", sans-serif;
+  color: #999999;
+  font-size: 17px;
+}
+div.right_content h5 {
+  color: var(--main-color);
+  font-weight: 900;
+}
+span.paragg {
+  font-weight: 900;
+  color: #606b79;
+}
+div.progress-bar {
+  box-shadow: 10px 50px 10px;
+  border-radius: 5px;
+  background-color: #1c1c1c;
+}
+div.progress-bar p,
+div.progress-bar p p {
+  margin-top: 2px;
+  font-size: 14px;
+}
+button.btn1 {
+  color: white;
+  background-color: #1c1c1c;
+  border: 0.5px solid #212020;
+  border-radius: 5px;
+  width: 33%;
+  height: 20%;
+  font-size: 14px;
+  transition: all 0.3s ease-in-out;
+}
+button.btn1:hover {
+  background-color: white;
+  color: var(--main-color);
+}
+button.btn2 {
+  background-color: white;
+  border: 0.5px solid var(--main-color);
+  border-radius: 5px;
+  color: var(--main-color);
+  width: 28%;
+  height: 20%;
+  font-size: 14px;
+  transition: all 0.3s ease-in-out;
+}
+button.btn2:hover {
+  color: white;
+  background-color: var(--main-color);
+}
+/*About me  */
+
+
+
+/* services*/
+div.services {
+  background-color: #f5f5f5;
+}
+.image2 {
+    font-size: 40px;
+    font-weight: 900;
+    line-height: 44px;
+    width: fit-content;
+}
+.image2::after {
+    content: "";
+    position: absolute;
+    bottom: -2px;
+    left: 0px;
+    right: 0px;
+    height: 4px;
+    background-image: url(../imgs/dots.png);
+    background-repeat: repeat;
+}
+
+div h2.font_color {
+  color: var(--main-color);
+  font-weight: 900;
+  font-size: 40px;
+}
+div i.icon {
+  width: 80px;
+  height: 80px;
+  padding: 20px;
+  left: 150px;
+  background-color: #f7f7f7;
+  border-radius: 50%;
+  transition: all 0.3s ease-in-out;
+}
+.card_border:hover div i.icon {
+  background-color: #1c1c1c;
+  color: white;
+}
+div.card_border {
+  border: none;
+}
+h5.font_weight {
+  font-weight: 800;
+}
+p.p1 {
+  font-size: 12px;
+}
+div.cards {
+  border-radius: 10px;
+}
+div.font_family {
+  font-family: "Montserrat", sans-serif;
+}
+div.font_family p {
+  color: #999999;
+}
+
+/* services*/
+
+
+
+
+/* portfolio */
+.nav-pills .nav-link.active {
+  background-color: transparent;
+}
+.ul-port{
+    border: none;
+}
+div.content_layer button.layer_btn{
+    border: 1px solid black;
+    border-radius: 50%;
+    padding-block: 2px;
+    font-size: 14px;
+    background-color: black;
+    color: white;
+}
+div.content_layer{
+    margin-top: 20px;
+}
+div.layer>*{
+    transition: all .8s ease-in-out;
+}
+div.portfolio_image:hover div.layer>*{
+    margin: 0px;
+
+}
+div.layer{
+    background-color: white;
+    opacity: 0;
+    transition: all .8s ease-in-out;
+}
+div.layer:hover{
+    opacity: 1; 
+}
+div.content_layer button.layer_btn:hover{
+    background-color: white;
+    color: black;
+
+}
+div.content_layer a{
+    width: 30px;
+    border-radius: 50%;
+    padding-block: 2px;
+
+}
+ul.nav-tabs .nav-item .nav-link {
+    padding: 0;
+    font-weight: 900;
+    color: var(--main-color);
+    position: relative;
+    border: none;
+}
+.layer{
+    inset: 5px;
+}
+/* portfolio */
+
+
+
+/* testimonial */
+
+.testimonial {
+  width: 130px;
+  height: 130px;
+}
+.testimonial2 {
+  width: 120px;
+  height: 160px;
+}
+div.testmon_content p.p7 {
+  color: #818181;
+}
+
+div.testimonial_section {
+  background-color: #f7f7f7;
+}
+
+.carousel-indicators [data-bs-target] {
+  height: 15px;
+  width: 15px;
+  background-color: rgb(255, 255, 255);
+}
+div.carousel-indicators button {
+  background-color: #cccecd !important;
+}
+.carousel-indicators button:hover {
+  background-color: #869791 !important;
+}
+.color_testimonial{
+    background-color: #F7F7F7;
+}
+/* testimonial */
+
+div.services_footer {
+  background-color: white;
+}
+.color_fon {
+  font-family: "Montserrat", sans-serif;
+
+  color: var(--main-color);
+}
+.fon_weight2 {
+  font-weight: 900;
+}
+div i.icon2 {
+  width: 80px;
+  height: 80px;
+  padding: 20px;
+  left: 150px;
+}
+div.services_footer {
+  padding-top: 90px;
+  padding-bottom: 50px;
+}
+p.p_fon {
+  font-weight: 700;
+  color: #748182;
+}
+section.content3 {
+    background-color: #F7F7F7;
+  padding-bottom: 90px;
+}
+
+
+/* our_team */
+
+div.back_cont {
+  font-family: "Montserrat", sans-serif;
+  background-color: #5b5b5b;
+  font-size: 30px;
+  padding: 0;
+  margin: 0;
+}
+
+
+
+
+
+div.card-icons {
+    background-color: rgba(255, 255, 255, 0.8);
+    inset: 100px;
+    opacity: 0;
+    transition: all 0.5s ease-in-out;
+  }
+  div.card:hover .card-icons {
+    transform: rotateY(180deg);
+    opacity: 1;
+    inset: 5px;
+  }
+  .social-icons a {
+    color: white;
+    text-decoration: none;
+  }
+  .social-icons {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background-color:black;
+
+  
+    transition: all 0.5s ease-in-out;
+  }
+  .social-icons:hover {
+    background-color: white;
+    border: 1px solid var(--main-color);
+    color: var(--main-color);
+}
+  .social-icons:hover a {
+    color: black;
+  }
+  div.content_image {
+    overflow: hidden;
+  }
+  div.content_image img {
+    transition: all 0.5s ease-in-out;
+  }
+  div.content_image:hover img {
+    transform: scale(1.2);
+  }
+/* our_team */
+
+
+
+/* contact */
+div.contact-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f8f9fa;
+  color: var(--main-color);
+  transition: all 0.5s ease-in-out;
+}
+div.contact-icons:hover div.contact-icon {
+  background-color: var(--main-color);
+  color: white;
+}
+.input_background {
+  background-color: #f8f9fa;
+}
+.buttonsubmit {
+  padding: 10px 35px;
+  transition: 0.5s all ease-in-out;
+  border-radius: 5px;
+  background-color: #2d2d2d;
+  color: white;
+}
+.buttonsubmit:hover {
+  background-color: white;
+  border: 1px solid;
+}
+/* contact */
+
+
+
+/* footer */
+footer {
+background-color: #1c1c1c;
+}
+footer div.content_foot div p {
+  color: #748182;
+}
+/* footer */
